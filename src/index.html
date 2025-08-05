@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Homework 003</title>
+    <link rel="stylesheet" href="output.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body
+    class="min-h-screen flex items-center justify-center bg-gradient-to-br from-blue-100 via-purple-100 to-pink-100 px-4 py-8"
+  >
+    <main
+      class="max-w-4xl w-full p-8 rounded-2xl shadow-2xl bg-white border border-gray-200 space-y-8 transition-all duration-500 hover:shadow-purple-300"
+    >
+      <header
+        class="flex items-center text-3xl gap-3 text-purple-700 font-bold select-none"
+      >
+        <span>🎓</span>
+        <h1 class="whitespace-nowrap tracking-wide">Student List Manager</h1>
+      </header>
+      <main>
+        <section class="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <input
+            id="student-name"
+            type="text"
+            class="border-2 p-3 rounded-xl border-gray-300 px-4 focus:outline-none focus:border-blue-400 focus:ring-2 focus:ring-blue-400 transition placeholder-gray-400 shadow-sm"
+            placeholder="Student Name"
+          />
+          <input
+            id="student-grade"
+            type="text"
+            class="border-2 p-3 rounded-xl border-gray-300 px-4 focus:outline-none focus:border-blue-400 focus:ring-2 focus:ring-blue-400 transition placeholder-gray-400 shadow-sm"
+            placeholder="Grade (A, B, C, ...)"
+          />
+          <button
+            type="button"
+            class="p-3 rounded-xl bg-blue-600 text-white font-medium hover:bg-blue-700 transition active:scale-95 transform shadow-md cursor-pointer"
+          >
+            + Add Student
+          </button>
+        </section>
+        <section class="grid grid-cols-1 md:grid-cols-[5fr_1fr_1fr] gap-4 mt-6">
+          <input
+            type="text"
+            class="border-2 p-3 rounded-xl px-4 border-gray-300 focus:outline-none focus:border-purple-400 focus:ring-2 focus:ring-purple-400 transition placeholder-gray-400 shadow-sm"
+            placeholder="Filter by Grade"
+          />
+          <button
+            type="button"
+            class="p-3 rounded-xl bg-purple-600 text-white hover:bg-purple-700 flex items-center justify-center gap-2 active:scale-95 transition transform shadow-md cursor-pointer"
+          >
+            <i class="fa-solid fa-magnifying-glass"></i> Filter
+          </button>
+          <button
+            type="button"
+            class="p-3 rounded-xl bg-gray-300 hover:bg-gray-400 text-gray-800 transition active:scale-95 transform shadow-md cursor-pointer"
+          >
+            Reset
+          </button>
+        </section>
+        <section
+          class="flex items-center text-xl gap-2 mt-6 text-gray-700 font-semibold select-none"
+        >
+          <i class="fa-solid fa-clipboard-list text-purple-500"></i>
+          <h2 class="font-bold">Students</h2>
+        </section>
+
+        <!-- <section
+          id="student-list"
+          class="grid grid-cols-1 sm:grid-cols-2 gap-6"
+        ></section> -->
+
+        <section
+          id="student-list"
+          class="grid grid-cols-1 sm:grid-cols-2 gap-6"
+        >
+          <div
+            class="student-card relative bg-white rounded-xl p-5 shadow-md overflow-hidden hover:shadow-xl transition-shadow duration-300 group"
+          >
+            <div
+              class="absolute top-0 left-0 h-full w-1 bg-gradient-to-b from-sky-400 to-blue-600 rounded-l-full"
+            ></div>
+            <h3
+              class="font-semibold text-lg group-hover:text-blue-600 transition duration-300"
+            >
+              1. Piseth Mao
+            </h3>
+            <p class="text-gray-600">
+              Grade:
+              <span
+                class="font-semibold text-blue-600 group-hover:text-purple-600 transition"
+                >B</span
+              >
+            </p>
+          </div>
+          <div
+            class="student-card relative bg-white rounded-xl p-5 shadow-md overflow-hidden hover:shadow-xl transition-shadow duration-300 group"
+          >
+            <div
+              class="absolute top-0 left-0 h-full w-1 bg-gradient-to-b from-sky-400 to-blue-600 rounded-l-full"
+            ></div>
+            <h3
+              class="font-semibold text-lg group-hover:text-blue-600 transition duration-300"
+            >
+              2. Chanchhay Srey
+            </h3>
+            <p class="text-gray-600">
+              Grade:
+              <span
+                class="font-semibold text-blue-600 group-hover:text-purple-600 transition"
+                >A</span
+              >
+            </p>
+          </div>
+        </section>
+
+        <!-- <template id="student-template">
+          <div class="grid-cols-1 sm:grid-cols-2 gap-6">
+            <div
+              class="student-card relative bg-white rounded-xl p-5 shadow-md overflow-hidden hover:shadow-xl transition-shadow duration-300 group"
+            >
+              <div
+                class="absolute top-0 left-0 h-full w-1 bg-gradient-to-b from-sky-400 to-blue-600 rounded-l-full"
+              ></div>
+              <h3 class="student-name font-semibold text-lg group-hover:text-blue-600 transition duration-300">1. Piseth Mao</h3>
+              <p class="text-gray-600">
+                Grade: <span class="student-grade font-semibold text-blue-600 group-hover:text-purple-600 transition">B</span>
+              </p>
+            </div>
+          </div>
+        </template> -->
+      </main>
+      <footer class="pt-4 border-t">
+        <section>
+          <h4 class="text-gray-600 text-sm select-none">
+            Total Students: <span class="font-semibold text-purple-700">2</span>
+          </h4>
+        </section>
+      </footer>
+    </main>
+    <script src="../node_modules/preline/dist/preline.js"></script>
+    <script src="./js/script.js"></script>
+  </body>
+</html>
